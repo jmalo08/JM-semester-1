@@ -9,7 +9,7 @@ import sqlite3
 conn = sqlite3.connect("leeds_eats.db")
 
 query = "SELECT name FROM restaurants WHERE cuisine = ?;"
-rows = conn.execute(query, ("Thai",)).fetchall() # note the , which makes it into a tuple!
+rows = conn.execute(query, ("Chinese",)).fetchall() # note the , which makes it into a tuple!
 
 for (name,) in rows:
     print(name)
